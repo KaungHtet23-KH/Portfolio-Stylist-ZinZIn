@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylist ZinZin | Luxury Hair Artistry</title>
+    <meta name="description"
+        content="Official portfolio of Stylist ZinZin. Specialized in coloring, highlights, and trendy transformations at Sedona Hotel Yangon.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+
+    <!-- Side Socials -->
+    <div class="side-socials">
+        <div class="side-separator"></div>
+        <a href="https://www.facebook.com/share/1EHHEgD7J3/" target="_blank">
+            facebook <i class="fab fa-facebook-f"></i>
+        </a>
+        <div class="side-separator"></div>
+        <a href="javascript:void(0)" onclick="openViber()">
+            viber <i class="fab fa-viber"></i>
+        </a>
+        <div class="side-separator"></div>
+        <a href="https://www.tiktok.com/@nt.zin44" target="_blank">
+            tiktok <i class="fab fa-tiktok"></i>
+        </a>
+        <div class="side-separator"></div>
+    </div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-bg">
+            <div class="loader-column"></div>
+            <div class="loader-column"></div>
+            <div class="loader-column"></div>
+            <div class="loader-column"></div>
+        </div>
+        <div class="loader-content">
+            <div class="loader-text-wrapper">
+                <span class="loader-logo-new text-dark" id="loader-logo">Zin Zin</span>
+            </div>
+            <div class="loader-progress-container">
+                <div class="loader-progress-bar" id="loader-bar"></div>
+            </div>
+            <div class="loader-perc-new" id="loader-perc-new">00%</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar-main" class="navbar navbar-expand-lg fixed-top py-4">
+        <div class="container " style="background-color: transparent !important;;">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <div class="brand-icon me-2">
+                    <svg viewBox="0 0 40 40" width="30" height="30">
+                        <path d="M20 0L40 20L20 40L0 20L20 0Z" fill="currentColor" opacity="0.1" />
+                        <path d="M20 5L35 20L20 35L5 20L20 5Z" fill="none" stroke="currentColor" stroke-width="2" />
+                        <path d="M20 12L28 20L20 28L12 20L20 12Z" fill="currentColor" />
+                    </svg>
+                </div>
+                <span class="fw-bold fs-4">Zin<span class="text-accent">Zin</span></span>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3 active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#gallery">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#salon">Contacts</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#contact" class="btn btn-accent rounded-0 px-4">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-dual-swiper-section">
+        <div class="container h-100 position-relative">
+            <div class="row h-100 align-items-center">
+                <!-- Left: Static Brand Info (Optional but keeps layout clean) -->
+                <div class="col-lg-5" data-aos="fade-right">
+                    <h1 class="display-3 fw-bold mb-4">Less Talk,More Style</h1>
+                    <p class="lead mb-5 opacity-75">Bespoke Hair Artistry & Luxury Style.<br>Creation
+                        modern,personalized looks that bring out your confidence.</p>
+                    <a href="#contact" class="btn btn-accent btn-lg px-5 py-3 rounded-0">Learn more</a>
+                </div>
+
+                <!-- Right: Image Swiper & Number Swiper (Stacked) -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="swiper bg-light-subtle imgSwiper mb-5">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="hero-img-wrapper">
+                                    <img src="assets/header1.png" alt="Stylist ZinZin" class="img-fluid">
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="hero-img-wrapper">
+                                    <img src="assets/header2.png" alt="Stylist ZinZin Art" class="img-fluid">
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="hero-img-wrapper">
+                                    <img src="assets/header3.png" alt="Hair Artistry" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Number Swiper (Positioned below the image with gap) -->
+                    <div class="number-swiper-container">
+                        <div class="swiper numSwiper">
+                            <div class="swiper-wrapper" style="color: transparent !important;">
+                                <div class="swiper-slide">.01</div>
+                                <div class="swiper-slide">.02</div>
+                                <div class="swiper-slide">.03</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Unified Navigation Arrows -->
+            <div class="hero-navigation-custom">
+                <div class="swiper-button-prev-custom"><i class="fas fa-arrow-left"></i></div>
+                <div class="swiper-button-next-custom"><i class="fas fa-arrow-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary -->
+    <section class="py-5 bg-luxury-black overflow-hidden">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h2 class="section-title">Professional Summary</h2>
+                    <p class="lead text-gold mb-4 italic">Crafting confidence through technical excellence and creative
+                        vision.</p>
+                    <p class="opacity-75 leading-relaxed mb-4">
+                        Stylist ZinZin is a passionate and trend-focused hair stylist known for creating modern,
+                        stylish, and personalized hair transformations. Based on the content shared across social media,
+                        ZinZin specializes in hair coloring, highlights, perm styles, and contemporary hair designs that
+                        reflect current beauty trends.
+                    </p>
+                    <p class="opacity-75 leading-relaxed">
+                        With a strong eye for detail and creativity, each service is tailored to enhance the client’s
+                        natural beauty while maintaining healthy hair.
+                    </p>
+                </div>
+                <div class="col-lg-5 offset-lg-1" data-aos="fade-left">
+                    <div class="stats-card p-5 rounded-4 text-center">
+                        <i class="fas fa-crown text-gold fa-3x mb-4"></i>
+                        <h3 class="h2 fw-bold mb-3">Luxury Standards</h3>
+                        <p class="opacity-50 mb-0">Specialized in transformations that blend modern aesthetics with
+                            absolute hair integrity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="py-5 bg-transparent overflow-hidden">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="zoom-in">
+                    <div class="position-relative">
+                        <img src="assets/stylistZinZin.jpeg" alt="Stylist ZinZin"
+                            class="img-fluid rounded-4 shadow-2xl border border-gold-subtle">
+                        <div class="position-absolute bottom-0 start-0 m-4 bg-luxury-black p-4 rounded-3 border-start border-4 border-gold"
+                            data-aos="fade-up" data-aos-delay="300">
+                            <h4 class="text-gold mb-0">ZINZIN</h4>
+                            <p class="small text-uppercase tracking-wider mb-0 opacity-50">Lead Stylist</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1" data-aos="fade-left">
+                    <h6 class="text-accent text-uppercase tracking-widest mb-3">Behind the Scissors</h6>
+                    <h2 class="section-title mb-4"><span id="meet-typing"></span><span class="typing-cursor">|</span>
+                    </h2>
+                    <p class="lead opacity-75 mb-4">"Hair is the richest ornament of women."</p>
+                    <p class="opacity-75 mb-5">
+                        ZinZin brings a fresh, artistic perspective to modern hair design. With years of experience
+                        specializing in high-end transformations at Sedona Hotel Yangon, she combines technical
+                        precision
+                        with a deep understanding of global trends.
+                    </p>
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <h3 class="fw-bold text-accent mb-0 me-3">9+</h3>
+                                <p class="small text-uppercase tracking-wider mb-0 opacity-50">Years of<br>Excellence
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <h3 class="fw-bold text-accent mb-0 me-3">1k+</h3>
+                                <p class="small text-uppercase tracking-wider mb-0 opacity-50">Happy<br>Clients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 bg-luxury-black overflow-hidden">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title text-center">Service Menu</h2>
+                <p class="text-gold tracking-widest uppercase">Exquisite Hair Solutions</p>
+            </div>
+
+            <div class="row g-5">
+                <!-- Color -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="service-category-title text-gold"><i class="fas fa-palette me-2"></i> Color</h4>
+                    <div class="service-list">
+                        <div class="service-item"><span>Root Touchup</span></div>
+                        <div class="service-item"><span>Whole Head</span></div>
+                        <div class="service-item"><span>Creative Colours</span></div>
+                        <div class="service-item"><span>No-Ammonia</span></div>
+                    </div>
+                </div>
+
+                <!-- Highlight -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="service-category-title text-gold"><i class="fas fa-magic me-2"></i> Highlight</h4>
+                    <div class="service-list">
+                        <div class="service-item"><span>Highlight: 6 Lines</span></div>
+                        <div class="service-item"><span>Half Head</span></div>
+                        <div class="service-item"><span>Ombre color</span></div>
+                        <div class="service-item"><span>Highlight: 60 Lines</span></div>
+                        <div class="service-item"><span>Caucasian Highlights</span></div>
+                    </div>
+                </div>
+
+                <!-- Perm -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="service-category-title text-gold"><i class="fas fa-wind me-2"></i> Perm</h4>
+                    <div class="service-list">
+                        <div class="service-item"><span>Perm: 4-Point</span></div>
+                        <div class="service-item"><span>Digital/Nano Perm</span></div>
+                        <div class="service-item"><span>Treatment & Nano</span></div>
+                    </div>
+                </div>
+
+                <!-- Straightening -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <h4 class="service-category-title text-gold"><i class="fas fa-align-left me-2"></i> Straightening
+                    </h4>
+                    <div class="service-list">
+                        <div class="service-item"><span>St: Fringe</span></div>
+                        <div class="service-item"><span>St: Root</span></div>
+                        <div class="service-item"><span>St: Full</span></div>
+                    </div>
+                </div>
+
+                <!-- Treatment -->
+                <div class="col-lg-8 col-md-12" data-aos="fade-up" data-aos-delay="500">
+                    <h4 class="service-category-title text-gold"><i class="fas fa-spa me-2"></i> Scalp & Hair Care</h4>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="service-item"><span>Scalp: Light Treatment</span></div>
+                            <div class="service-item"><span>Scalp: Basic Treatment</span></div>
+                            <div class="service-item"><span>Scalp: Full Treatment</span></div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="service-item"><span>Scalp: Stem Cell</span></div>
+                            <div class="service-item"><span>Hair Cut & Wash</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-luxury-dark overflow-hidden">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title text-center">Stylist ZinZin's Gallery</h2>
+                <p class="text-gold tracking-widest uppercase">The Before & After Experience</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="ba-container shadow-lg">
+                        <span class="ba-label ba-label-before">Before</span>
+                        <span class="ba-label ba-label-after">After</span>
+                        <div class="ba-image-pair">
+                            <img src="assets/mainbe.jpeg" alt="Before Ombre" class="ba-img">
+                            <img src="assets/mainaf.jpeg" alt="After Ombre" class="ba-img">
+                        </div>
+                        <div class="p-4 bg-white text-center">
+                            <h5 class="fw-bold mb-1">Signature Ombre Transformation</h5>
+                            <p class="small text-muted mb-0">Seamless transition & premium tone</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="ba-container shadow-lg">
+                        <span class="ba-label ba-label-before">Before</span>
+                        <span class="ba-label ba-label-after">After</span>
+                        <div class="ba-image-pair">
+                            <img src="assets/behigh.jpeg" alt="Before Highlights" class="ba-img">
+                            <img src="assets/afhight.jpeg" alt="After Highlights" class="ba-img">
+                        </div>
+                        <div class="p-4 bg-white text-center">
+                            <h5 class="fw-bold mb-1">Luxury Balayage Artistry</h5>
+                            <p class="small text-muted mb-0">High-dimension color & healthy shine</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mb-5" data-aos="fade-up">
+                <p class="text-gold tracking-widest uppercase mb-4">Artistry Showcase</p>
+            </div>
+
+            <!-- Masonry Gallery -->
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-item-studio tall">
+                        <img src="assets/crazy.jpeg" alt="Signature Color">
+                        <div class="gallery-overlay-studio">
+                            <div class="overlay-content">
+                                <span class="category-tag">Color Artistry</span>
+                                <h4 class="m-0">Signature Crazy Color</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-item-studio">
+                        <img src="assets/cut.jpeg" alt="Precision Cut">
+                        <div class="gallery-overlay-studio">
+                            <div class="overlay-content">
+                                <span class="category-tag">Styling</span>
+                                <h4 class="m-0">Precision Cut</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-studio mt-4">
+                        <img src="assets/hightlight.jpeg" alt="Balayage">
+                        <div class="gallery-overlay-studio">
+                            <div class="overlay-content">
+                                <span class="category-tag">Color Artistry</span>
+                                <h4 class="m-0">Signature Ombré</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-item-studio tall">
+                        <img src="assets/Sprem.JPG" alt="Luxury Perm">
+                        <div class="gallery-overlay-studio">
+                            <div class="overlay-content">
+                                <span class="category-tag">Texture</span>
+                                <h4 class="m-0">Luxury Perm</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="text-center mt-5 pt-4" data-aos="fade-up">
+                <a href="https://www.tiktok.com/@nt.zin44" target="_blank" class="btn btn-accent btn-lg px-5 py-3">
+                    <i class="fab fa-tiktok me-2"></i> See More on TikTok
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TikTok Video Section -->
+    <section class="py-5 bg-luxury-black overflow-hidden">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title text-center">Featured Transformations</h2>
+                <p class="text-gold tracking-widest uppercase">Watch the Magic on TikTok</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8" data-aos="zoom-in">
+                    <div
+                        class="tiktok-video-wrapper shadow-2xl rounded-4 overflow-hidden border border-gold border-opacity-20">
+                        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@nt.zin44"
+                            data-unique-id="nt.zin44" data-embed-type="creator"
+                            style="max-width: 780px; min-width: 288px;">
+                            <section>
+                                <a target="_blank"
+                                    href="https://www.tiktok.com/@nt.zin44?refer=creator_embed">@nt.zin44</a>
+                            </section>
+                        </blockquote>
+                        <script async src="https://www.tiktok.com/embed.js"></script>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="py-5 bg-luxury-black overflow-hidden">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-md-4 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-4">
+                        <i class="fas fa-wand-magic-sparkles text-gold fa-3x mb-4"></i>
+                        <h4 class="mb-3">Trendy Artistry</h4>
+                        <p class="opacity-50 small">Modern styling techniques tailored to global beauty trends.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center border-start border-end border-gold border-opacity-10"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="p-4">
+                        <i class="fas fa-fingerprint text-gold fa-3x mb-4"></i>
+                        <h4 class="mb-3">Personalized</h4>
+                        <p class="opacity-50 small">Detailed consultations to match your personality and lifestyle.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center" data-aos="fade-up" data-aos-delay="500">
+                    <div class="p-4">
+                        <i class="fas fa-heart-pulse text-gold fa-3x mb-4"></i>
+                        <h4 class="mb-3">Hair Health</h4>
+                        <p class="opacity-50 small">Dedicated focus on aesthetic beauty and long-term hair integrity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Salon Information -->
+    <section id="salon" class="py-5 bg-luxury-dark overflow-hidden">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="section-title">The Salon</h2>
+                    <div class="salon-details pe-lg-5">
+                        <div class="mb-4">
+                            <h5 class="text-gold mb-2"><i class="fas fa-location-dot me-2"></i> Location</h5>
+                            <p class="opacity-75">Sedona Hotel Yangon, 1 Kabar Aye Pagoda Rd,<br>Yangon 11081, Myanmar
+                            </p>
+                        </div>
+                        <div class="mb-4">
+                            <h5 class="text-gold mb-2"><i class="fas fa-phone-volume me-2"></i> Direct Line</h5>
+                            <p class="opacity-75">09759803727</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5 class="text-gold mb-2"><i class="fas fa-clock me-2"></i> Hours</h5>
+                            <p class="opacity-75 mb-1">Open daily: 10:00 AM - 8:00 PM</p>
+                            <p class="text-gold small fw-bold">Closed every Wednesday (Day Off)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div
+                        class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-2xl border border-gold border-opacity-20">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3818.46014454747!2d96.1511213759089!3d16.82823811802319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c193504383120b%3A0xc3485747683451e0!2sSedona%20Hotel%20Yangon!5e0!3m2!1sen!2smm!4v1700000000000!5m2!1sen!2smm"
+                            style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social -->
+    <section class="py-5 bg-luxury-black overflow-hidden">
+        <div class="container py-5 text-center">
+            <h2 class="section-title text-center" data-aos="fade-up">Join the Community</h2>
+            <div class="row justify-content-center g-4 mt-4">
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+                    <a href="https://www.tiktok.com/@nt.zin44" target="_blank"
+                        class="social-link-card p-4 d-block text-decoration-none">
+                        <i class="fab fa-tiktok fa-2x text-gold mb-3"></i>
+                        <h6 class="text-secondary-emphasis mb-0">@nt.zin44</h6>
+                    </a>
+                </div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+                    <a href="https://www.facebook.com/share/1EHHEgD7J3/" target="_blank"
+                        class="social-link-card p-4 d-block text-decoration-none">
+                        <i class="fab fa-facebook fa-2x text-gold mb-3"></i>
+                        <h6 class="text-secondary-emphasis mb-0">Stylist ZinZin</h6>
+                    </a>
+                </div>
+                <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+                    <a href="javascript:void(0)" onclick="openViber()"
+                        class="social-link-card p-4 d-block text-decoration-none">
+                        <i class="fab fa-viber fa-2x text-gold mb-3"></i>
+                        <h6 class="text-secondary-emphasis mb-0">Say Hello on <span
+                                class="text-primary fw-bold">Viber</span></h6>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-gold overflow-hidden">
+        <div class="container py-5 text-center" data-aos="fade-up">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-light">
+                    <h2 class="section-title text-center ">Reserve Your Session</h2>
+                    <p class="lead mb-5 fw-bold">Experience luxury transformations at Sedona Hotel Yangon.</p>
+                    <a href="tel:09759803727" class="btn btn-dark btn-lg px-5 py-3 shadow-xl fw-bold">
+                        <i class="fas fa-phone-alt me-2"></i> Book Now: 09759803727
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-black text-white text-center">
+        <div class="container">
+            <p class="mb-0 opacity-50">&copy; 2026 Stylist ZinZin. Luxury Hair Artistry.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-in-out',
+        });
+
+        // Initialize Swipers
+        const imgSwiper = new Swiper('.imgSwiper', {
+            loop: true,
+            speed: 1000,
+            effect: 'fade',
+            fadeEffect: { crossFade: true },
+            autoplay: { delay: 5000, disableOnInteraction: false },
+            navigation: {
+                nextEl: '.swiper-button-next-custom',
+                prevEl: '.swiper-button-prev-custom',
+            },
+        });
+
+        const numSwiper = new Swiper('.numSwiper', {
+            loop: true,
+            speed: 1000,
+            effect: 'fade',
+            fadeEffect: { crossFade: true },
+            allowTouchMove: false, // Numbers shouldn't be draggable
+        });
+
+        // Synchronize Swipers
+        imgSwiper.controller.control = numSwiper;
+        numSwiper.controller.control = imgSwiper;
+
+        // Ultimate Preloader Logic
+        const loaderBar = document.getElementById('loader-bar');
+        const loaderPercNew = document.getElementById('loader-perc-new');
+        const loaderLogo = document.getElementById('loader-logo');
+        let loadCount = 0;
+
+        // Meet ZinZin Typewriter Logic (About Section)
+        const meetText = "Meet Zin Zin";
+        const meetTypingElement = document.getElementById('meet-typing');
+        let meetCharIndex = 0;
+
+        function typeMeetZinZin() {
+            if (meetCharIndex < meetText.length) {
+                meetTypingElement.textContent += meetText.charAt(meetCharIndex);
+                meetCharIndex++;
+                const delay = Math.floor(Math.random() * 100) + 100;
+                setTimeout(typeMeetZinZin, delay);
+            }
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    setTimeout(typeMeetZinZin, 500);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const aboutSection = document.getElementById('about');
+        if (aboutSection) observer.observe(aboutSection);
+
+        // Initial reveal animations (Preloader)
+        setTimeout(() => {
+            loaderLogo.classList.add('reveal');
+            loaderPercNew.classList.add('reveal');
+        }, 300);
+
+        const loadInterval = setInterval(() => {
+            loadCount += Math.floor(Math.random() * 2) + 1;
+
+            if (loadCount >= 100) {
+                loadCount = 100;
+                clearInterval(loadInterval);
+
+                // Exit animation sequence
+                setTimeout(() => {
+                    document.body.classList.add('loaded');
+                    setTimeout(() => {
+                        AOS.refresh();
+                    }, 600);
+                }, 800);
+            }
+
+            if (loaderBar) loaderBar.style.width = loadCount + '%';
+            if (loaderPercNew) loaderPercNew.innerText = loadCount.toString().padStart(2, '0') + '%';
+        }, 40);
+
+        // Keep existing functions but cleanup preloader logic
+        function openViber() {
+            const phoneNumber = "+959759803727";
+            const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+            if (isMobile) {
+                // Mobile: Try deep link
+                window.location.href = `viber://chat?number=${phoneNumber}`;
+            } else {
+                // Desktop: Try viber link or fallback to web
+                window.open(`viber://chat?number=${phoneNumber}`, '_blank');
+                // Fallback for those without desktop app
+                setTimeout(() => {
+                    if (document.hasFocus()) {
+                        window.open("https://www.viber.com/en/", "_blank");
+                    }
+                }, 2000);
+            }
+        }
+
+    </script>
+</body>
+
+</html>
